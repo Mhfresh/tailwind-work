@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Store</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!-- navbar -->
+    <nav class="flex  justify-between lg:px-10 px-3 items-center lg:bg-no-repeat bg-cover border-b-white bg-black sticky top-0 z-50 py-5 border-b border-gray-300">
+        <a href="#"><img src="images/logo.webp" height="70px" width="70px" alt="logo"></a>
+        <ul class="flex items-center gap-10 pr-10 text-2xl text-white max-lg:hidden cursor-pointer">
+            <a href="index.html"><li class="hover:text-gray-600 duration-300">Home</li></a>
+            <a href="about.html"><li class="hover:text-gray-600 duration-300">About Us</li></a>
+            <a href="order.html"><li class="hover:text-gray-600 duration-300">Order</li></a>
+        </ul>
+    </nav>
+<!-- hero -->
+    <section
+        class="min-h-screen bg-[linear-gradient(to_bottom,rgba(0,0,0,0.7),rgba(0,0,0,0.2)),url('images/back-ground.jpg')] bg-cover bg-center">
+        <div class="flex flex-col items-center justify-center h-full text-center px-6 py-60">
+            <h1 class="text-white text-6xl mb-4">🛒 Welcome to Hassan Store</h1>
+            <p class="text-white text-xl max-w-3xl">
+                Welcome to Hassan Store, your one‑stop destination for quality products at unbeatable value.
+                We pride ourselves on offering a carefully curated selection designed to fit your lifestyle—
+                whether you’re upgrading your home, refreshing your wardrobe, or finding the perfect gift.
+                With secure checkout, fast delivery, and friendly customer support, shopping with us is simple,
+                reliable, and enjoyable.
+            </p>
+        </div>
+    </section>
+<!-- section 1 -->
+    <section class="min-h-[60dvh] bg-slate-900">
+        <div class="flex max-md:flex-col  items-center justify-between gap-10 ">
+            <div class="flex flex-col text-white px-5 ">
+                <h1 class="text-4xl max-md:text-1xl ">What we offer</h1>
+                <p class="text-xl max-md:text-sm pt-5">Curated Products 🛍️ – A wide range of quality items carefully selected to meet your everyday needs.
+                
+                Affordable Prices 💰 – Great value without compromising on style, durability, or performance.
+                
+                Fast & Reliable Delivery 🚚 – Your orders arrive quickly and safely, right to your doorstep.
+                
+                Secure Shopping 🔒 – Shop with confidence using trusted payment options and a safe checkout process.
+                
+                Friendly Support 🤝 – Our customer service team is always ready to assist you with any questions.
+                
+                Exclusive Deals 🎉 – Special discounts and seasonal offers you won’t want to miss.</p>
+            </div>
+            <div>
+                <img src="images/store1.jpg" height="1000px" width="5000px" class="px-10 py-10" alt="">
+            </div>
+        </div>
+    </section>
+<!-- section 2 -->
+    <section class="bg-white p-5 md:p-20 mx-auto w-fit shadow-2xl rounded-2xl">
+        <div class="bg-slate-300 rounded-lg p-2 lg:w-fit w-full">
+            <span class="bg-white py-1 p-3 px-10 max-md:block max-md:text-center md:border-r md:border-gray-400 hover:bg-slate-300 transition-all cursor-pointer">
+                Groceries
+            </span>
+            <span class="bg-white py-1 p-2 px-10 hover:bg-slate-300 font-semibold transition-all max-md:block max-md:text-center max-md:border-t max-md:border-gray-400 cursor-pointer">
+                Food stuff
+            </span>
+        </div>
+        <form class="grid lg:grid-cols-4 items-end text-gray-700 gap-10">
+            <div class="flex flex-col gap-2">
+                <label>Groceries</label>
+                <select class="border border-gray-400 p-2 rounded-md">
+                    <option>Select Groceries</option>
+                    <option>Corn Flakes</option>
+                    <option>Golden More</option>
+                    <option>Coco Pops</option>
+                    <option>Snow Flakes</option>
+                    <option>Coco Rings</option>
+                    <option>Breads</option>
+                    <option>Blueband Butter</option>
+                    <option>peanut Butter</option>
+                    <option>Oat Milk</option>
+                    <option>Peak Milk</option>
+                    <option>Milo</option>
+                    <option>Sugar Cubes</option>
+                </select>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label>Food stuff</label>
+                <select class="border border-gray-400 p-2 rounded-md">
+                    <option>select Food stuff</option>
+                    <option>Rice</option>
+                    <option>Beans</option>
+                    <option>spaghetti</option>
+                    <option>Patatos</option>
+                    <option>Yams</option>
+                    <option>oils</option>
+                    <option>Tomato ketup</option>
+                </select>
+            </div>
+            <div>
+                <label class="flex flex-col gap-2">Day to deliveried</label>
+                <input type="text" placeholder="Delivery Data" class="border border-gray-400 p-2 rounded-md">
+            </div>
+            <a href="order.html">
+                <button
+                    class="text-white text-md py-5 px-10 bg-slate-800 hover:bg-gray-700 hover:animate-bounce transition-all duration-400 font-semibold rounded-lg cursor-pointer">
+                    Place orders
+                </button>
+            </a>
+        </form>
+    </section>
+<!-- section 3 -->
+    <section class="bg-slate-500 min-h-dvh grid lg:grid-cols-2 md:p-20 gap-5">
+        <div>
+            <div class="space-y-2">
+                <h2 class="text-4xl text-gray-800 font-semibold">What make us Special</h2>
+                <p class="text-gray-700 text-md">You can call and text us to speck to member of our team. we are always happy to help.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-5">
+                <div>
+                    <i class="fa-solid fa-car text-5xl text-slate-900"></i>
+                    <h3 class="text-2xl text-gray-800 font-bold">Delivery service</h3>
+                    <p class="text-gray-700">At Hassan Store, we know that great shopping doesn’t end at checkout—it’s all about how quickly and safely your order
+                    reaches you. That’s why our delivery service is designed to be fast, dependable, and stress‑free</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-utensils text-5xl text-slate-900"></i>
+                    <h3 class="text-2xl text-gray-800 font-bold">Food service</h3>
+                    <p class="text-gray-700">At Hassan Store, we believe that great food deserves great service. That’s why our food service is built around
+                    freshness, speed, and care. From the moment you place an order to the time it arrives at your table or doorstep, we make
+                    sure every detail is handled with excellence.
+</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-lock text-5xl text-slate-900"></i>
+                    <h3 class="text-2xl text-gray-800 font-bold">A Store you can trust</h3>
+                    <p class="text-gray-700">At Hassan Store, reliability is at the heart of everything we do. We know that when you shop online, you want peace of
+                    mind — and that’s exactly what we deliver.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-cart-shopping text-5xl text-slate-900"></i>
+                    <h3 class="text-2xl text-gray-800 font-bold">Why Hassan Store stands out</h3>
+                    <p class="text-gray-700">At Hassan Store, we don’t just sell products—we deliver an experience you can count on. Our store is built on a
+                    foundation of trust, quality, and customer satisfaction, making us the go‑to destination for shoppers who want the very
+                    best.</p>
+                </div>
+            </div>
+        </div>
+        <img src="images/store2.jpg" alt="">
+    </section>
+<!-- section 4 -->
+    <section class="min-h-[30dvh] bg-slate-400 p-5 lg:p-20">
+        <h1 class="text-gray-800 text-3xl font-bold">
+            New Alert
+        </h1>
+    </section>
+<!-- section 5 -->
+    <section class="min-h-[40dvh] bg-slate-500 md:p-26 p-5">
+        <h1 class="text-gray-700 font-semibold text-2xl mb-3">Subscribe to our Newsletter</h1>
+        <form class="lg:w-1/2 flex max-md:flex-col items-center gap-5">
+            <input type="text" placeholder="Enter Email Address" class="border border-white outline-none p-3 rounded-lg w-full text-gray-700">
+            <button class="bg-slate-800 text-white text-lg rounded-lg p-3 hover:bg-gray-700 hover:animate-bounce duration-500 transition-all max-md:w-full cursor-pointer">Subscribe</button>
+        </form>
+    </section>
+
+    <a href="order.html"><span class="inline-block w-[17rem] bg-slate-800 max-md:hidden text-white text-xl p-5 rounded-tr-lg  hover:text-gray-600 duration-300 fixed bottom-0 right-6">
+        Order Now
+    </span></a>
+<!-- footer section -->
+    <section class="min-h-dvh bg-black md:p-20 p-3">
+        <div class="grid lg:grid-cols-5 justify-center">
+            <div class="lg:px-3">
+                <h2 class="text-white text-4xl max-lg:text-center capitalize font-bold ml-1 lg:px-7">Hassan Store</h2>
+                <p class="text-lg text-gray-500 mt-3 lg:ml-3 max-lg:text-center">shop with us, Your number reliable and trusted online store.</p>
+            </div>
+            <div class="space-y-2 px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Socials</h3>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">Whatsapp</p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">Instagram</p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">Twitter</p>
+            </div>
+            <div class="lg:px-7">
+                <h3 class="text-white text-3xl text-start max-lg:text-center capitalize font-bold ml-1">quick links</h3>
+                <a href="index.html"><p  class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">Home</p></a>
+                <a href="about.html"><p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">About</p></a>
+                <a href="#"><p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">Services</p></a>
+            </div>
+            <div class="lg:px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Contact Us</h3>
+                <span class="flex items-center gap-2 overflow-hidden w-fit max-lg:content-center">
+                    <i class="fa-solid fa-phone text-xl text-green-700"></i>
+                    <p class="text-xl text-gray-500 max-lg:text-center">(+234)9053759473</p>
+                </span>
+                <span class="flex items-center gap-2 max-lg:content-center">
+                    <i class="fa-brands fa-whatsapp text-xl text-green-700 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">(+234)9038680378</p>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-brands fa-instagram text-xl text-pink-400 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">@mhfresh2004</p>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-brands fa-twitter text-xl text-blue-400 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">@mhfresh2004</p>
+                </span>
+            </div>
+            <div class="space-y-2 lg:px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Support</h3>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 max-lg:text-center">terms & condition</p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 max-lg:text-center">privacy policy</p>
+            </div>
+        </div>
+            <div class="flex px-20 mt-15 py-8 border-t-1 border-white m-3">
+                <p class="text-xl text-gray-500 text-center w-full">copyright &copy; Hassanstore. All right reserved</p>
+            </div>
+    </section>
+</body>
+</html>

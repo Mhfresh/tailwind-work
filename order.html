@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Store</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!--about  navbar -->
+<nav
+    class="flex  justify-between lg:px-10 px-3 items-center lg:bg-no-repeat bg-cover border-b-white bg-black sticky top-0 z-50 py-5 border-b border-gray-300">
+    <a href="index.html"><img src="images/logo.webp" height="70px" width="70px" alt="logo"></a>
+    <ul class="flex items-center gap-10 pr-10 text-2xl text-white max-lg:hidden cursor-pointer">
+        <a href="index.html">
+            <li class="hover:text-gray-600 duration-300">Home</li>
+        </a>
+        <a href="about.html">
+            <li class="hover:text-gray-600 duration-300">About Us</li>
+        </a>
+        <a href="order.html">
+            <li class="hover:text-gray-600 duration-300">Order</li>
+        </a>
+    </ul>
+</nav>
+<!-- order section -->
+    <section class="min-h-[70dvh] bg-slate-200 p-5 md:p-20 mx-auto w-fit shadow-2xl rounded-2xl">
+        <div class="bg-slate-300 rounded-lg p-2 lg:w-fit w-full">
+            <span
+                class="bg-white py-1 p-3 px-10 max-md:block max-md:text-center md:border-r md:border-gray-400 hover:bg-slate-300 transition-all cursor-pointer">
+                Groceries
+            </span>
+            <span
+                class="bg-white py-1 p-2 px-10 hover:bg-slate-300 font-semibold transition-all max-md:block max-md:text-center max-md:border-t max-md:border-gray-400 cursor-pointer">
+                Food stuff
+            </span>
+        </div>
+        <form class="grid lg:grid-cols-4 items-end text-gray-700 gap-10">
+            <div class="flex flex-col gap-2">
+                <label>Groceries</label>
+                <select class="border border-gray-400 p-2 rounded-md">
+                    <option>Select Groceries</option>
+                    <option>Corn Flakes</option>
+                    <option>Golden More</option>
+                    <option>Coco Pops</option>
+                    <option>Snow Flakes</option>
+                    <option>Coco Rings</option>
+                    <option>Breads</option>
+                    <option>Blueband Butter</option>
+                    <option>peanut Butter</option>
+                    <option>Oat Milk</option>
+                    <option>Peak Milk</option>
+                    <option>Milo</option>
+                    <option>Sugar Cubes</option>
+                </select>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label>Food stuff</label>
+                <select class="border border-gray-400 p-2 rounded-md">
+                    <option>select Food stuff</option>
+                    <option>Rice</option>
+                    <option>Beans</option>
+                    <option>spaghetti</option>
+                    <option>Patatos</option>
+                    <option>Yams</option>
+                    <option>oils</option>
+                    <option>Tomato ketup</option>
+                </select>
+            </div>
+            <div>
+                <label class="flex flex-col gap-2">Delivery Address</label>
+                <input type="text" placeholder="Delivery Address" class="border border-gray-400 p-2 rounded-md">
+            </div>
+            <a href="index.html">
+                <button
+                class="text-white text-md py-5 px-10 bg-slate-800 hover:bg-gray-700 hover:animate-bounce transition-all duration-400 font-semibold rounded-lg cursor-pointer" onclick="alert('orders have been place suscessfulity')">
+                    Confirm Orders
+                </button>
+            </a>
+        </form>
+    </section>
+</body>
+</html>
